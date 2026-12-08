@@ -1,0 +1,11 @@
+# Config for the ty type checker / language server (used by the editor LSP).
+[environment]
+# Use the pixi environment instead of the system Python
+python = ".pixi/envs/default"
+python-version = "3.8"
+# Mirror pixi's PYTHONPATH and the editable installs (ty can't follow
+# setuptools' import-hook based editable installs)
+extra-paths = ["source", "isaacgym/python", "isaacgymenvs"]
+
+[src]
+exclude = [".pixi", "isaacgym", "isaacgymenvs", "notebooks", "images"]
