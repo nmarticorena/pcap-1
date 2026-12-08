@@ -11,6 +11,9 @@ git clone --recursive git@github.com:nmarticorena/pcap-1.git
 
 
 To install IsaacGym please download and extract `isaacgym` available [here](https://developer.nvidia.com/isaac-gym/download) in this folder.
+```
+./download-isaacgym.sh
+```
 
 ## Install dependencies
 To ensure all dependencies are installed in a reproducible manner, we use the package management tool [pixi](https://pixi.prefix.dev/latest/).
