@@ -9,6 +9,7 @@ notebooks/work2/data/tactile/simulation/rl
 .env.test.local
 .env.production.local
 .idea/
+typings/isaacgym-stubs/
 
 
 # Byte-compiled / optimized / DLL files
